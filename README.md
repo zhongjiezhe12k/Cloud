@@ -10,3 +10,4 @@ git config --global user.email "you@example.com"
  git config --global user.name "Your Name"
 （3）添加文件并进行提交：（3 - 1）在该目录下创建一个新的文件，例如“README.md”，并
 在README中添加一些内容；使用下面命令将工作区内容提交到暂存
+Second commit
